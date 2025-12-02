@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control series</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reset.css">
+</head>
+<body>
+
+    
+    <div class="app">
+        <header>
+            <h1>Control de Series</h1>
+        </header>
+        <section class="stats">
+            <div class="pending">
+                <span class="value">0</span>
+                <span class="label">Pendientes</span>
+            </div>
+            <div class="viewed">
+                <span class="value">0</span>
+                <span class="label">Vistas</span>
+            </div>
+        </section>
+        <div class="main-flex">
+            <section class="form">
+                <form>
+                    <label for="titulo">Título</label>
+                    <input type="text" id="titulo" placeholder="aqui tu serie favorita">
+                    <label for="plataforma">Plataforma</label>
+                    <select id="plataforma">
+                        <option>Netflix</option>
+                        <option>HBO</option>
+                        <option>Amazon</option>
+                        <option>Disney+</option>
+                        <option>Paramount</option>
+                    </select>
+                    <label for="estado">Estado</label>
+                    <select id="estado">
+                        <option>Pendiente</option>
+                        <option>Vista</option>
+                    </select>
+                    <label for="valoracion">Valoración (1-5)</label>
+                    <input type="number" id="valoracion" min="1" max="5">
+                    <button type="submit">Añadir a la lista</button>
+                </form>
+            </section>
+            <section class="list">
+                <!-- Las series se mostrarán aquí dinámicamente -->
+            </section>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
