@@ -1,3 +1,5 @@
+# Toni Ferrà Dev
+
 # Control de Series
 
 Este proyecto es una aplicación web sencilla para gestionar tus series favoritas. Permite añadir, marcar como vistas y eliminar series, mostrando estadísticas de las series pendientes y vistas.
